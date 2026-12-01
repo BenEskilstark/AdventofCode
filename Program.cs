@@ -1,12 +1,12 @@
 ﻿// global using Console = System.Diagnostics.Debug;
 
 using System.Diagnostics;
-using CurrentYear = Year2025;
+using CurrentYear = Year2026;
 
 
 Stopwatch timer = new();
 timer.Start();
-CurrentYear.Problem8.Solve();
+CurrentYear.Problem1.Solve();
 timer.Stop();
 
 // Format and display the TimeSpan value.
