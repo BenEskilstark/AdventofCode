@@ -11,13 +11,13 @@ public class Problem1
             .ForEach(c => freq[c]++);
 
         freq.Keys.ToList()
-            .FSort((a, b) => freq[b] - freq[a])
+            .OrderByDescending(c => freq[c])
             .Take(3).WriteLine()
             .Aggregate(1, (a, b) => a * b)
             .WriteLine("Part 1:");
 
         freq.Keys.ToList()
-            .FSort((a, b) => freq[a] - freq[b])
+            .OrderBy(c => freq[c])
             .Take(3).WriteLine()
             .Aggregate(1, (a, b) => a * b)
             .WriteLine("Part 2:");
